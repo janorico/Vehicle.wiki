@@ -1,3 +1,19 @@
+# With mouse:
+
+__Accelerate:__
+* Left mouse button
+
+__Accelerate back:__
+* Right mouse button
+
+__Brake:__
+* Middle mouse button
+
+__Steer:__
+* Moving the mouse.
+
+# With keyboard:
+
 __Accelerate:__
 * Up
 * Kp 8
