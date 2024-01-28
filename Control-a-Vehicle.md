@@ -15,18 +15,22 @@ __Steer:__
 # With keyboard
 
 __Accelerate:__
+* W
 * Up
 * Kp 8
 
 __Accelerate back:__
+* S
 * Down
 * Kp 2
 
 __Steer left:__
+* A
 * Left
 * Kp 4
 
 __Steer right:__
+* D
 * Right
 * Kp 6
 
