@@ -3,7 +3,7 @@
 * Download the latest version from [the website](https://janorico.github.io/programs/) or from [GitHub](https://www.github.com/Janorico/Vehicle/releases).
 * Run the installer and follow the instructions.
 
-# First start
+# Start
 
 To start Vehicle, you can use the desktop shortcut (when enabled), the start menu shortcut or (after install) the "Launch Vehicle" option on installer.
 
