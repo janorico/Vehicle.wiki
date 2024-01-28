@@ -1,6 +1,6 @@
 # Install
 
-* Download the latest version from [GitHub](https://www.github.com/Janorico/Vehicle/releases).
+* Download the latest version from [the website](https://janorico.github.io/programs/) or from [GitHub](https://www.github.com/Janorico/Vehicle/releases).
 * Run the installer and follow the instructions.
 
 # First start
